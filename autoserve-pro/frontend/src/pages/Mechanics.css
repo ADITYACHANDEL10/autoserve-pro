@@ -1,0 +1,23 @@
+.mech-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+
+.mech-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.mech-card:hover { transform: translateY(-2px); border-color: var(--border-strong); }
+.mech-card.busy { border-color: rgba(245,166,35,0.2); }
+.mech-card.free { border-color: rgba(0,212,170,0.15); }
+
+.mech-name { font-size: 14px; font-weight: 500; margin: 12px 0 3px; color: var(--text-primary); }
+.mech-spec { font-size: 12px; color: var(--text-muted); margin-bottom: 12px; }
+
+.mech-stats { display: flex; gap: 16px; }
+.mech-stat { font-size: 11px; color: var(--text-secondary); }
+.mech-stat strong { display: block; font-size: 16px; font-weight: 600; color: var(--text-primary); font-family: var(--font-display); }
+
+@media (max-width: 1100px) { .mech-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 700px)  { .mech-grid { grid-template-columns: 1fr; } }

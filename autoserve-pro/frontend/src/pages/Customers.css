@@ -1,0 +1,28 @@
+.customer-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+
+.customer-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 20px;
+  transition: all 0.2s;
+}
+.customer-card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+
+.customer-card-top { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.customer-name  { font-size: 14px; font-weight: 500; color: var(--text-primary); }
+.customer-phone { font-size: 12px; color: var(--text-muted); }
+.customer-email { font-size: 12px; color: var(--text-secondary); margin-bottom: 6px; }
+.customer-vehicle { font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+.customer-reg { font-size: 11px; color: var(--text-muted); margin-bottom: 12px; }
+
+.customer-footer {
+  display: flex; justify-content: space-between; align-items: center;
+  padding-top: 12px; border-top: 1px solid var(--border);
+}
+.customer-stat { font-size: 12px; color: var(--text-muted); display: flex; gap: 6px; align-items: center; }
+.customer-stat strong { font-size: 15px; font-weight: 600; color: var(--text-primary); font-family: var(--font-display); }
+.customer-since { font-size: 11px; color: var(--text-muted); }
+
+@media (max-width: 1100px) { .customer-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 700px)  { .customer-grid { grid-template-columns: 1fr; } }
